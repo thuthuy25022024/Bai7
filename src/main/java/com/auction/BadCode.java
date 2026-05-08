@@ -8,10 +8,10 @@ public class BadCode {
     this.balance = initialBalance;
   }
 
-  public int deposit(int amount){
-    System.out.println("amount: " + amount);
+  public int deposit(int _amount){
+    System.out.println("amount: " + _amount);
     int x=100;
-    balance = balance + amount;
+    balance = balance + _amount;
     return balance;
   }
 
